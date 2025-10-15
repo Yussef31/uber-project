@@ -1,0 +1,20 @@
+# Environnement virtuel Python
+Lib/
+Scripts/
+pyvenv.cfg
+Include/
+__pycache__/
+*.pyc
+*.pyo
+
+# Airflow
+airflow/logs/
+airflow/airflow.db
+airflow/airflow-webserver.pid
+airflow/webserver_config.py
+*.log
+*.pid
+
+# Base de données
+*.db
+*.sqlite
